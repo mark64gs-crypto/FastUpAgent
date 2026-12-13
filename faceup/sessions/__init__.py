@@ -1,0 +1,1 @@
+"""Пакет сессий: models (данные), hot (RAM), cold (PostgreSQL/SQLite)."""
