@@ -2,7 +2,7 @@
 
 Запуск:
   FaceUpBruh              — случайный факт
-  FaceUpBruh --version    — версия beta 0.1.0
+  FaceUpBruh --version    — версия beta 0.1.1
   python3 -m faceup.bruh  — то же без установки скрипта
 """
 

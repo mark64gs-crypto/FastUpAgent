@@ -60,7 +60,7 @@ def build_registry() -> CommandRegistry:
     reg.register("/sudo", "Права администратора", security_cmds.cmd_sudo)
     reg.register("/safe-key", "Ключи, которые модель не видит", security_cmds.cmd_safe_key)
     # разное
-    reg.register("/version", "Версия (0.1.0 beta)", misc_cmds.cmd_version)
+    reg.register("/version", "Версия (0.1.1 beta)", misc_cmds.cmd_version)
     reg.register("/help", "Что делает каждая команда", misc_cmds.cmd_help)
     reg.register("/exit", "Выйти из TUI (Ctrl+Q)", misc_cmds.cmd_exit)
     reg.register("/theme", "Выбор темы", misc_cmds.cmd_theme)

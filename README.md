@@ -1,4 +1,4 @@
-# FaceUpHarness — beta 0.1.0
+# FaceUpHarness — beta 0.1.1
 
 TUI-агент для работы с LLM-провайдерами. Python отвечает за TUI, сессии и
 провайдеры; Go-часть (`go/faceup-tools`) — рабочий мост для безопасности,
@@ -6,12 +6,12 @@ TUI-агент для работы с LLM-провайдерами. Python от�
 
 ## ВНИМАНИЕ / DISCLAIMER
 
-FaceUpHarness 0.1.0 — **тестовая beta-версия**, а не готовый стабильный продукт.
+FaceUpHarness 0.1.1 — **тестовая beta-версия**, а не готовый стабильный продукт.
 
 - Функции `safe-key`, `sudo`, `subagents`, MCP, RAG, skills и работа с внешними
   хостами являются тестовыми и не дают гарантий.
 - **Автор не несёт ответственности** за ущерб, потерю данных, расходы,
-  действия агента или ошибки, arising из использования этого ПО.
+  действия агента или ошибки, возникшие при использовании этого ПО.
 - Проверяйте команды и данные сами; используйте на свой страх и риск.
 - То же предупреждение показывается при старте сессии в TUI и в `/help`.
 
@@ -31,7 +31,10 @@ python3 -m faceup --question "привет" --provider custom --model model-name
 python3 -m faceup --list-models
 ```
 
-В TUL: `/connect`, `/model`, `/theme`, `/mcp`, `/mcp-import`, `/rag`,
+Быстрая установка: `install.sh` (Linux/macOS) или
+`packaging/windows/install.ps1` (Windows) — см. [INSTALL.md](INSTALL.md).
+
+В TUI: `/connect`, `/model`, `/theme`, `/mcp`, `/mcp-import`, `/rag`,
 `/skills`, `/safe-key`, `/doctor`.
 
 ## Структура

@@ -45,7 +45,7 @@ class MCPClient:
                         "protocolVersion": "2024-11-05",
                         "capabilities": {},
                         "clientInfo": {"name": "FaceUpHarness",
-                                       "version": "0.1.0"}}})
+                                       "version": "0.1.1"}}})
         self._read(rid)
         self._notify("notifications/initialized", {})
 

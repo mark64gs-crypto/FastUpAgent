@@ -2,7 +2,7 @@
 
 Команды из ТЗ:
   FaceUp                            — запуск TUI
-  FaceUp --version                  — версия beta 0.1.0
+  FaceUp --version                  — версия beta 0.1.1
   FaceUp --help                     — команды CLI
   FaceUp --config "..." --utils "..." — открыть конфиг в редакторе
   FaceUp --connect "endpoint" --api-key "..." --provider "..."
@@ -22,7 +22,7 @@ from faceup.config import Config
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(
         prog="FaceUp",
-        description="FaceUpHarness — TUI-агент (beta 0.1.0)",
+        description="FaceUpHarness — TUI-агент (beta 0.1.1)",
         add_help=False,
     )
     p.add_argument("--version", action="store_true",
@@ -50,7 +50,7 @@ def build_parser() -> argparse.ArgumentParser:
     return p
 
 
-HELP_TEXT = """FaceUpHarness beta 0.1.0 — CLI
+HELP_TEXT = """FaceUpHarness beta 0.1.1 — CLI
 
   FaceUp                              запустить TUI
   FaceUp --version                   версия

@@ -19,7 +19,7 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-UA = "Mozilla/5.0 (X11; Linux x86_64) FaceUpHarness/0.1.0"
+UA = "Mozilla/5.0 (X11; Linux x86_64) FaceUpHarness/0.1.1"
 
 
 def _get(url: str, timeout: int = 15) -> str:

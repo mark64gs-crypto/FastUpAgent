@@ -25,7 +25,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DIST = ROOT / "dist"
 GO_DIR = ROOT / "go" / "faceup-tools"
-VERSION = "0.1.0"
+VERSION = "0.1.1"
 
 TARGETS = {
     ("linux", "i386"): ("linux", "386", ""),

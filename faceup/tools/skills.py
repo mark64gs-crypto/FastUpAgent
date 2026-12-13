@@ -51,7 +51,7 @@ def _fetch(source: str) -> str:
         return p.read_text(encoding="utf-8", errors="replace")
     url = _raw_url(source)
     req = urllib.request.Request(url,
-                                 headers={"User-Agent": "FaceUpHarness/0.1.0"})
+                                 headers={"User-Agent": "FaceUpHarness/0.1.1"})
     with urllib.request.urlopen(req, timeout=20) as resp:
         return resp.read().decode("utf-8", "replace")
 

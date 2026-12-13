@@ -1,4 +1,4 @@
-# Установка FaceUpHarness 0.1.0 beta
+# Установка FaceUpHarness 0.1.1 beta
 
 > ВНИМАНИЕ: это тестовая beta-версия. Автор не несёт ответственности за
 > ущерб, потерю данных, расходы или действия агента. Используйте на свой
@@ -7,6 +7,31 @@
 Требования: **Python ≥ 3.11**, Go ≥ 1.22 (только для сборки), терминал с UTF-8
 и 256 цветами (`TERM=xterm-256color`). PostgreSQL нужен только если задаёшь
 `db_url = postgresql://…`; по умолчанию используется SQLite-файл рядом с конфигом.
+
+## Автоустановка (рекомендуется)
+
+Linux/macOS:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/mark64gs-crypto/FastUpAgent/v0.1.1-beta/install.sh | sh
+# или с указанием префикса:
+FACEUP_PREFIX="$HOME/.local" sh install.sh
+```
+
+Скрипт сам определяет ОС/архитектуру, качает готовый архив релиза
+`v0.1.1-beta`, а если его нет — клонирует репозиторий и собирает из
+исходников. Ставит в `$HOME/.local` и создаёт `~/.local/bin/faceup`.
+
+Windows (PowerShell):
+
+```powershell
+irm https://raw.githubusercontent.com/mark64gs-crypto/FastUpAgent/v0.1.1-beta/packaging/windows/install.ps1 | iex
+# или локально:
+.\packaging\windows\install.ps1
+```
+
+Скрипт качает windows-архив под вашу архитектуру (или собирает из
+исходников), ставит `windows-curses` и создаёт команду `faceup`.
 
 ## Из исходников
 
@@ -39,13 +64,13 @@ python3 packaging/build.py linux armv8 tar.zst   # GOARCH=arm64
 
 Установка:
 
-- `tar.zst`: `tar --use=zstd -xf faceup-0.1.0-linux-x86_64.tar.zst && cd … && ./bin/faceup`
+- `tar.zst`: `tar --use=zstd -xf faceup-0.1.1-linux-x86_64.tar.zst && cd … && ./bin/faceup`
 - `tar.gz`: `tar xzf … && cd … && ./bin/faceup`
 - Windows: распаковать zip, запустить `install.ps1` из PowerShell (нужен Python 3.11+; `windows-curses` поставится автоматически), затем `faceup`.
-- `deb`: `sudo dpkg -i faceup_0.1.0_amd64.deb`
-- `rpm`: `sudo rpm -i faceup-0.1.0-1.x86_64.rpm`
+- `deb`: `sudo dpkg -i faceup_0.1.1_amd64.deb`
+- `rpm`: `sudo rpm -i faceup-0.1.1-1.x86_64.rpm`
 - Nix (flake): `nix profile install .#faceup` из каталога `packaging/`, либо `nix profile install ./packaging/faceup.nix`
-- Gentoo: скопировать `packaging/faceup-0.1.0.ebuild` в local overlay, `emerge =app-misc/faceup-0.1.0`.
+- Gentoo: скопировать `packaging/faceup-0.1.1.ebuild` в local overlay, `emerge =app-misc/faceup-0.1.1`.
 
 ## Конфиг
 

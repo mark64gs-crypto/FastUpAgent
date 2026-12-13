@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "faceup"
-version = "0.1.0"
+version = "0.1.1"
 description = "FaceUpHarness — TUI-агент для работы с LLM-провайдерами"
 requires-python = ">=3.11"
 # Только стандартная библиотека + опциональные драйверы.
