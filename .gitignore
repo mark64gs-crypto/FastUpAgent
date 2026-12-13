@@ -1,0 +1,36 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.DS_Store
+.unrestricted/runtime/
+.unrestricted/history.db*
+.surfaceagent/runtime/
+.surfaceagent/history.db*
+.surfaceagent/memory.db*
+surfaceagent
+sudo_helper
+sudo-helper/sudo-helper
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+.venv/
+# рантайм FaceUp
+faceup.json
+faceup.db
+history.txt
+models_cache.json
+
+# пример конфига без секретов
+!faceup.example.json
+
+# скомпилированный бинарник Go (собирается при установке)
+go/faceup-tools/faceup-tools
+go/faceup-tools/faceup-tools.exe
+
+# локальные наброски и логи
+samples/
+*.log
+*.db

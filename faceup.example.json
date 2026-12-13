@@ -1,0 +1,24 @@
+{
+  "provider": "local",
+  "model": "",
+  "providers": {
+    "local": {
+      "name": "local",
+      "endpoint": "http://127.0.0.1:8888/v1",
+      "api_key": "",
+      "key_ref": ""
+    }
+  },
+  "db_url": "",
+  "safe_mode": "risk",
+  "work_folder": "",
+  "theme": "nord",
+  "language": "ru",
+  "mcp_servers": {},
+  "rag_bases": [],
+  "skills": [],
+  "sudo_enabled": false,
+  "ssh_keys_file": "",
+  "autocompact_threshold": 0.75,
+  "context_window": 131072
+}
